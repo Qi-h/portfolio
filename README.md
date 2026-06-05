@@ -53,7 +53,8 @@ SaaS 产品着陆页 — HTML/CSS
 
 ## 📬 联系方式
 
-- GitHub: [你的用户名]
+- GitHub: [Qi-h](https://github.com/Qi-h)
+- Email: qi.h2048@gmail.com
 - 平台: 猪八戒 / 程序员客栈 / Fiverr
 
 ---
